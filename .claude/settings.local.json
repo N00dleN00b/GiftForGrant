@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell -Command \"$lines = Get-Content ''c:\\\\Users\\\\numar\\\\Downloads\\\\4yearanniversary!\\\\index.html''; $lines[1958..1968]\")",
+      "Bash(ls -la \"4yearanniversary\"*)",
+      "Bash(dir \"c:\\\\Users\\\\numar\\\\Downloads\\\\4yearanniversary!\" /s /b)",
+      "Bash(powershell -Command \"[Convert]::ToBase64String\\([IO.File]::ReadAllBytes\\(''''c:\\\\Users\\\\numar\\\\Downloads\\\\4yearanniversary!\\\\pictures\\\\car.jpg''''\\)\\)\")"
+    ]
+  }
+}
